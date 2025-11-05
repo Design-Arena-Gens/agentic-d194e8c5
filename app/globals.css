@@ -1,0 +1,51 @@
+:root {
+  --bg: #0b1020;
+  --panel: #121a33;
+  --text: #e6e9f2;
+  --muted: #9aa3b2;
+  --accent: #6ea8ff;
+  --accent-2: #8ee7c3;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  background: linear-gradient(180deg, #0b1020 0%, #0e1430 100%);
+  color: var(--text);
+}
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 20px 60px;
+}
+header { text-align: center; margin-bottom: 24px; }
+h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: 0.3px; }
+.tagline { margin: 0; color: var(--muted); }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+.card {
+  background: rgba(18, 26, 51, 0.8);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px;
+  padding: 16px;
+}
+.card h3 { margin: 0 0 6px; font-size: 18px; }
+.card .meta { color: var(--muted); font-size: 13px; margin-bottom: 10px; }
+.card a { color: var(--accent); text-decoration: none; }
+.card a:hover { text-decoration: underline; }
+
+.badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; border: 1px solid rgba(255,255,255,0.12); color: var(--accent-2); }
+
+.section { margin-top: 36px; }
+.section h2 { font-size: 20px; margin: 0 0 8px; }
+.section p { margin: 0 0 10px; color: var(--muted); }
+
+footer { margin-top: 40px; text-align: center; color: var(--muted); font-size: 13px; }
